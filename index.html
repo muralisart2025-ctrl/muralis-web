@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muralis | Arte Mural & Diseño de Interiores Personalizado</title>
+    <meta name="description" content="Transformamos espacios con murales artísticos, pinturas personalizadas y diseños únicos. Arte que respira vida en tus paredes.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="container nav-content">
+            <div class="logo">Muralis</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#portfolio">Portafolio</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <div class="hero-bg">
+            <img src="hero-mural.jpg" alt="Mural artístico abstracto" id="hero-img">
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-tag">Arte sin límites</span>
+                <h1>Transformamos tus paredes en lienzos vivos</h1>
+                <p>Creamos murales personalizados y diseños únicos que capturan la esencia de tu espacio. Desde interiores residenciales hasta grandes fachadas urbanas.</p>
+                <a href="#contacto" class="btn-primary">Inicia tu proyecto</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Nuestros Servicios</h2>
+                <p>Combinamos técnicas tradicionales con visión contemporánea para ofrecer soluciones artísticas integrales.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card glass-panel reveal">
+                    <span class="service-icon">🎨</span>
+                    <h3>Murales a Medida</h3>
+                    <p>Paredes exteriores e interiores que cuentan historias y transforman atmósferas.</p>
+                </div>
+                <div class="service-card glass-panel reveal">
+                    <span class="service-icon">🖌️</span>
+                    <h3>Pinturas y Dibujos</h3>
+                    <p>Obras personalizadas en lienzo o papel con diversas técnicas artísticas.</p>
+                </div>
+                <div class="service-card glass-panel reveal">
+                    <span class="service-icon">📐</span>
+                    <h3>Diseño de Espacios</h3>
+                    <p>Consultoría de color y diseño visual para optimizar el impacto estético de tu entorno.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Explora nuestro Arte</h2>
+                <p>Una selección de proyectos recientes donde la creatividad y la técnica se encuentran.</p>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item reveal">
+                    <img src="portfolio-1.jpg" alt="Mural naturaleza">
+                    <div class="portfolio-info">
+                        <h3>Oasis Urbano</h3>
+                        <p>Mural residenial - 2024</p>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal">
+                    <img src="portfolio-2.jpg" alt="Pintura abstracta">
+                    <div class="portfolio-info">
+                        <h3>Nebulosa</h3>
+                        <p>Óleo sobre lienzo - 2023</p>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal">
+                    <img src="portfolio-3.jpg" alt="Diseño geométrico">
+                    <div class="portfolio-info">
+                        <h3>Ritmo Geométrico</h3>
+                        <p>Fachada comercial - 2024</p>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal">
+                    <img src="portfolio-4.jpg" alt="Dibujo realista">
+                    <div class="portfolio-info">
+                        <h3>Retrato del Horizonte</h3>
+                        <p>Dibujo a carboncillo - 2023</p>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal">
+                    <img src="portfolio-5.jpg" alt="Ilustración digital personalizada">
+                    <div class="portfolio-info">
+                        <h3>Estilo Minimalista</h3>
+                        <p>Ilustración digital - 2024</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Crea algo único</h2>
+                <p>Cuéntanos tu idea y le daremos vida. Presupuestos sin compromiso.</p>
+            </div>
+            
+            <div class="contact-form glass-panel reveal">
+                <form id="mural-form" action="https://formspree.io/f/mpqyodlb" method="POST">
+                    <input type="hidden" name="_subject" id="email-subject" value="Nuevo mensaje de Muralis">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre..." required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Idea del Proyecto</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos brevemente qué tienes en mente..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width: 100%; border: none; cursor: pointer;">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 3rem 0; border-top: 1px solid var(--glass-border); text-align: center;">
+        <div class="container">
+            <div class="logo" style="margin-bottom: 1rem;">Muralis</div>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">&copy; 2024 Muralis - Arte Mural & Diseño. <br> Hecho con pasión por el arte.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
